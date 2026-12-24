@@ -43,5 +43,3 @@ The release candidate was checked from its repository root before packaging.
 - release dependency pin for portable rerun: Z3 4.15.4.0, matching the Linux
   benchmark environment recorded in `docs/ENVIRONMENT.md`.
 
-The repository contents were checked against `release_manifest.json` and
-`SHA256SUMS.txt` after validation.
