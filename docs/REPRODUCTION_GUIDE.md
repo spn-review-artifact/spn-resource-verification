@@ -4,7 +4,7 @@ The released files support modular checking of the reported witnesses, fixed
 instances, resource tables, and validation data. They are intended for
 independent verification of the reported results.
 
-## R2 entry points
+## entry points
 
 Current manuscript numbering is documented in `docs/PAPER_TABLE_MAP.md`.
 The legacy filename `table10_main.csv` now corresponds to manuscript Table 13.
