@@ -1,6 +1,6 @@
 # Current manuscript table map
 
-This map uses the R2 manuscript numbering. Verification is modular: functional
+This map uses the manuscript numbering. Verification is modular: functional
 witness checks, recorded synthesis evidence, and resource-model calculations
 are distinct evidence layers.
 
